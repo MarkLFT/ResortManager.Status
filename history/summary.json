@@ -246,11 +246,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.rm-crm.com.ico",
     "slug": "rm-crm-singapore-hub",
     "status": "down",
-    "uptime": "95.58%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.16%",
-    "uptimeYear": "95.58%",
+    "uptime": "95.48%",
+    "uptimeDay": "96.16%",
+    "uptimeWeek": "99.45%",
+    "uptimeMonth": "95.03%",
+    "uptimeYear": "95.48%",
     "time": 1035,
     "timeDay": 821,
     "timeWeek": 903,
@@ -260,7 +260,7 @@
       "2026-10-31": 29,
       "2026-11-12": 1117,
       "2026-11-11": 1003,
-      "2026-12-03": 1
+      "2026-12-03": 55
     }
   },
   {
@@ -269,11 +269,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/admin.rm-crm.com.ico",
     "slug": "rm-crm-london-core",
     "status": "down",
-    "uptime": "95.59%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.16%",
-    "uptimeYear": "95.59%",
+    "uptime": "95.48%",
+    "uptimeDay": "96.18%",
+    "uptimeWeek": "99.45%",
+    "uptimeMonth": "95.03%",
+    "uptimeYear": "95.48%",
     "time": 135,
     "timeDay": 69,
     "timeWeek": 135,
@@ -283,7 +283,7 @@
       "2026-10-31": 29,
       "2026-11-12": 1117,
       "2026-11-11": 1003,
-      "2026-12-03": 0
+      "2026-12-03": 55
     }
   }
 ]
