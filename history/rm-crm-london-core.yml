@@ -1,7 +1,7 @@
 url: https://admin.rm-crm.com/health/ready
-status: down
-code: 503
-responseTime: 184
-lastUpdated: 2026-12-04T11:24:05.569Z
+status: up
+code: 200
+responseTime: 99
+lastUpdated: 2026-12-05T03:04:31.132Z
 startTime: 2026-10-31T02:28:34.552Z
 generator: Upptime <https://github.com/upptime/upptime>
